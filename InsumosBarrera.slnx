@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InsumosBarrera.Datos/InsumosBarrera.Datos.csproj" />
+  <Project Path="InsumosBarrera.Entidades/InsumosBarrera.Entidades.csproj" />
+  <Project Path="InsumosBarrera.Negocio/InsumosBarrera.Negocio.csproj" />
+  <Project Path="InsumosBarrera.Presentacion/InsumosBarrera.Presentacion.csproj" />
+</Solution>
